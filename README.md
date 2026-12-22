@@ -16,8 +16,8 @@
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
-cd visualcare
+git clone https://github.com/AbdulRehmanMehar/Velvet-POS---Luxury-Nightlife-Point-of-Sale-Loyalty-Platform-POC.git
+cd Velvet-POS---Luxury-Nightlife-Point-of-Sale-Loyalty-Platform-POC
 
 # 2. Install dependencies
 npm install
